@@ -1,0 +1,401 @@
+customerID,tenure,tenure_bucket,Contract,InternetService,PaymentMethod,addon_count,MonthlyCharges,TotalCharges,churn_probability,monthly_revenue_at_risk,risk_tier,value_tier,retention_action
+2908-TELCO,1,0-12m,Month-to-month,Fiber optic,Electronic check,3,100.64,100.99,0.969393,97.56,High,High Value,Priority Account Outreach + Custom Retention Offer
+2507-TELCO,13,13-24m,Month-to-month,Fiber optic,Electronic check,2,86.56,1145.08,0.955021,82.67,High,High Value,Priority Account Outreach + Custom Retention Offer
+1270-TELCO,19,13-24m,Month-to-month,Fiber optic,Electronic check,2,93.25,1823.67,0.941545,87.8,High,High Value,Priority Account Outreach + Custom Retention Offer
+1569-TELCO,15,13-24m,Month-to-month,Fiber optic,Electronic check,2,90.0,1368.71,0.9385,84.46,High,High Value,Priority Account Outreach + Custom Retention Offer
+2912-TELCO,7,0-12m,Month-to-month,Fiber optic,Electronic check,1,86.46,604.25,0.938326,81.13,High,High Value,Priority Account Outreach + Custom Retention Offer
+1458-TELCO,8,0-12m,Month-to-month,Fiber optic,Electronic check,4,104.37,868.14,0.93576,97.67,High,High Value,Priority Account Outreach + Custom Retention Offer
+1025-TELCO,4,0-12m,Month-to-month,Fiber optic,Electronic check,1,84.75,345.68,0.931188,78.92,High,High Value,Priority Account Outreach + Custom Retention Offer
+1110-TELCO,33,25-48m,Month-to-month,Fiber optic,Electronic check,0,72.99,2367.47,0.919452,67.11,High,High Value,Priority Account Outreach + Custom Retention Offer
+2094-TELCO,5,0-12m,Month-to-month,Fiber optic,Electronic check,0,75.46,367.04,0.919439,69.38,High,High Value,Priority Account Outreach + Custom Retention Offer
+1793-TELCO,4,0-12m,Month-to-month,Fiber optic,Bank transfer (automatic),3,93.27,361.27,0.91717,85.54,High,High Value,Priority Account Outreach + Custom Retention Offer
+1177-TELCO,12,0-12m,Month-to-month,Fiber optic,Electronic check,2,92.76,1124.06,0.914721,84.85,High,High Value,Priority Account Outreach + Custom Retention Offer
+1436-TELCO,20,13-24m,Month-to-month,Fiber optic,Electronic check,2,88.75,1804.87,0.913806,81.1,High,High Value,Priority Account Outreach + Custom Retention Offer
+2156-TELCO,4,0-12m,Month-to-month,DSL,Electronic check,4,85.73,334.37,0.912798,78.25,High,High Value,Priority Account Outreach + Custom Retention Offer
+1808-TELCO,2,0-12m,Month-to-month,Fiber optic,Electronic check,2,94.03,183.62,0.906339,85.22,High,High Value,Priority Account Outreach + Custom Retention Offer
+2107-TELCO,3,0-12m,Month-to-month,Fiber optic,Bank transfer (automatic),2,85.25,247.93,0.905867,77.23,High,High Value,Priority Account Outreach + Custom Retention Offer
+2787-TELCO,34,25-48m,Month-to-month,Fiber optic,Electronic check,0,79.24,2669.46,0.903696,71.61,High,High Value,Priority Account Outreach + Custom Retention Offer
+1166-TELCO,5,0-12m,Month-to-month,Fiber optic,Mailed check,3,97.63,483.12,0.901607,88.02,High,High Value,Priority Account Outreach + Custom Retention Offer
+1011-TELCO,12,0-12m,Month-to-month,Fiber optic,Electronic check,4,103.13,1276.06,0.899143,92.73,High,High Value,Priority Account Outreach + Custom Retention Offer
+2454-TELCO,6,0-12m,Month-to-month,DSL,Electronic check,2,70.25,433.91,0.898071,63.09,High,High Value,Priority Account Outreach + Custom Retention Offer
+2830-TELCO,9,0-12m,Month-to-month,Fiber optic,Electronic check,1,75.98,684.05,0.893622,67.9,High,High Value,Priority Account Outreach + Custom Retention Offer
+2243-TELCO,32,25-48m,Month-to-month,Fiber optic,Bank transfer (automatic),1,81.35,2699.48,0.892342,72.59,High,High Value,Priority Account Outreach + Custom Retention Offer
+2556-TELCO,29,25-48m,Month-to-month,Fiber optic,Electronic check,2,83.26,2428.02,0.891332,74.21,High,High Value,Priority Account Outreach + Custom Retention Offer
+1880-TELCO,4,0-12m,Month-to-month,Fiber optic,Credit card (automatic),0,73.8,287.65,0.887122,65.47,High,High Value,Priority Account Outreach + Custom Retention Offer
+1185-TELCO,11,0-12m,Month-to-month,Fiber optic,Electronic check,2,96.89,1084.62,0.882995,85.55,High,High Value,Priority Account Outreach + Custom Retention Offer
+2227-TELCO,11,0-12m,Month-to-month,Fiber optic,Electronic check,3,94.68,1081.97,0.882142,83.52,High,High Value,Priority Account Outreach + Custom Retention Offer
+1860-TELCO,22,13-24m,Month-to-month,Fiber optic,Electronic check,5,118.75,2632.43,0.879926,104.49,High,High Value,Priority Account Outreach + Custom Retention Offer
+1574-TELCO,14,13-24m,Month-to-month,Fiber optic,Bank transfer (automatic),1,76.84,1059.45,0.870949,66.92,High,High Value,Priority Account Outreach + Custom Retention Offer
+1794-TELCO,31,25-48m,Month-to-month,Fiber optic,Bank transfer (automatic),2,94.61,2987.43,0.867394,82.06,High,High Value,Priority Account Outreach + Custom Retention Offer
+1515-TELCO,30,25-48m,Month-to-month,Fiber optic,Electronic check,3,99.8,3023.97,0.863286,86.16,High,High Value,Priority Account Outreach + Custom Retention Offer
+2168-TELCO,13,13-24m,Month-to-month,Fiber optic,Bank transfer (automatic),3,92.25,1196.06,0.856921,79.05,High,High Value,Priority Account Outreach + Custom Retention Offer
+2589-TELCO,11,0-12m,Month-to-month,Fiber optic,Electronic check,2,88.83,970.67,0.853356,75.8,High,High Value,Priority Account Outreach + Custom Retention Offer
+1113-TELCO,1,0-12m,Month-to-month,Fiber optic,Mailed check,1,79.59,80.98,0.851401,67.76,High,High Value,Priority Account Outreach + Custom Retention Offer
+2431-TELCO,22,13-24m,Month-to-month,Fiber optic,Credit card (automatic),1,84.05,1783.61,0.843135,70.87,High,High Value,Priority Account Outreach + Custom Retention Offer
+1022-TELCO,6,0-12m,Month-to-month,DSL,Electronic check,1,67.17,389.61,0.841037,56.49,High,Standard Value,Targeted Retention Discount / Plan Check
+2437-TELCO,2,0-12m,Month-to-month,Fiber optic,Mailed check,3,104.13,203.95,0.83884,87.35,High,High Value,Priority Account Outreach + Custom Retention Offer
+1407-TELCO,36,25-48m,Month-to-month,Fiber optic,Electronic check,3,94.48,3313.5,0.838318,79.2,High,High Value,Priority Account Outreach + Custom Retention Offer
+1507-TELCO,0,0-12m,One year,Fiber optic,Electronic check,2,92.22,0.0,0.837828,77.26,High,High Value,Priority Account Outreach + Custom Retention Offer
+2528-TELCO,4,0-12m,Month-to-month,Fiber optic,Mailed check,3,92.92,379.78,0.837483,77.82,High,High Value,Priority Account Outreach + Custom Retention Offer
+1390-TELCO,26,25-48m,Month-to-month,Fiber optic,Mailed check,2,95.04,2537.11,0.836617,79.51,High,High Value,Priority Account Outreach + Custom Retention Offer
+2877-TELCO,28,25-48m,Month-to-month,DSL,Electronic check,2,37.8,1083.12,0.830593,31.4,High,Standard Value,Targeted Retention Discount / Plan Check
+2890-TELCO,21,13-24m,Month-to-month,Fiber optic,Bank transfer (automatic),2,84.04,1717.26,0.826994,69.5,High,High Value,Priority Account Outreach + Custom Retention Offer
+1312-TELCO,21,13-24m,Month-to-month,Fiber optic,Credit card (automatic),2,92.0,1869.45,0.826414,76.03,High,High Value,Priority Account Outreach + Custom Retention Offer
+2406-TELCO,25,25-48m,Month-to-month,Fiber optic,Credit card (automatic),1,84.1,2179.18,0.825813,69.45,High,High Value,Priority Account Outreach + Custom Retention Offer
+2463-TELCO,3,0-12m,Month-to-month,Fiber optic,Credit card (automatic),0,69.02,201.4,0.825131,56.95,High,Standard Value,Targeted Retention Discount / Plan Check
+1241-TELCO,6,0-12m,Month-to-month,Fiber optic,Credit card (automatic),2,89.37,540.27,0.824221,73.66,High,High Value,Priority Account Outreach + Custom Retention Offer
+1226-TELCO,32,25-48m,Month-to-month,Fiber optic,Bank transfer (automatic),3,98.97,3154.07,0.823665,81.52,High,High Value,Priority Account Outreach + Custom Retention Offer
+2677-TELCO,9,0-12m,Month-to-month,DSL,Electronic check,3,72.81,638.65,0.822504,59.89,High,High Value,Priority Account Outreach + Custom Retention Offer
+2847-TELCO,27,25-48m,Month-to-month,Fiber optic,Bank transfer (automatic),3,91.12,2537.59,0.820016,74.72,High,High Value,Priority Account Outreach + Custom Retention Offer
+2768-TELCO,27,25-48m,Month-to-month,DSL,Electronic check,3,75.06,2096.84,0.818442,61.43,High,High Value,Priority Account Outreach + Custom Retention Offer
+2034-TELCO,25,25-48m,Month-to-month,DSL,Electronic check,3,74.49,1931.9,0.818206,60.95,High,High Value,Priority Account Outreach + Custom Retention Offer
+2856-TELCO,21,13-24m,Month-to-month,DSL,Electronic check,2,66.09,1376.78,0.818182,54.07,High,Standard Value,Targeted Retention Discount / Plan Check
+1771-TELCO,23,13-24m,Month-to-month,Fiber optic,Credit card (automatic),3,101.33,2294.01,0.817447,82.83,High,High Value,Priority Account Outreach + Custom Retention Offer
+2577-TELCO,3,0-12m,Month-to-month,Fiber optic,Mailed check,4,103.55,302.99,0.815846,84.48,High,High Value,Priority Account Outreach + Custom Retention Offer
+1132-TELCO,7,0-12m,Month-to-month,DSL,Credit card (automatic),3,74.4,526.86,0.81536,60.66,High,High Value,Priority Account Outreach + Custom Retention Offer
+2706-TELCO,18,13-24m,Month-to-month,Fiber optic,Mailed check,3,94.74,1715.86,0.814875,77.2,High,High Value,Priority Account Outreach + Custom Retention Offer
+2127-TELCO,14,13-24m,Month-to-month,Fiber optic,Credit card (automatic),1,79.16,1139.62,0.809226,64.06,High,High Value,Priority Account Outreach + Custom Retention Offer
+2445-TELCO,3,0-12m,Month-to-month,DSL,Credit card (automatic),2,67.43,201.54,0.805777,54.33,High,Standard Value,Targeted Retention Discount / Plan Check
+1297-TELCO,31,25-48m,Month-to-month,Fiber optic,Electronic check,5,110.36,3424.5,0.803556,88.68,High,High Value,Priority Account Outreach + Custom Retention Offer
+2722-TELCO,34,25-48m,Month-to-month,Fiber optic,Mailed check,1,78.16,2682.89,0.798841,62.44,High,High Value,Priority Account Outreach + Custom Retention Offer
+2994-TELCO,9,0-12m,Month-to-month,Fiber optic,Credit card (automatic),4,100.82,917.65,0.796267,80.28,High,High Value,Priority Account Outreach + Custom Retention Offer
+2956-TELCO,32,25-48m,Month-to-month,Fiber optic,Mailed check,2,91.43,2963.72,0.794202,72.61,High,High Value,Priority Account Outreach + Custom Retention Offer
+2479-TELCO,28,25-48m,Month-to-month,Fiber optic,Mailed check,2,86.38,2333.57,0.780952,67.46,High,High Value,Priority Account Outreach + Custom Retention Offer
+1103-TELCO,2,0-12m,Month-to-month,DSL,Mailed check,3,78.45,159.96,0.780462,61.23,High,High Value,Priority Account Outreach + Custom Retention Offer
+1079-TELCO,39,25-48m,Month-to-month,Fiber optic,Bank transfer (automatic),2,87.51,3535.2,0.779681,68.23,High,High Value,Priority Account Outreach + Custom Retention Offer
+1861-TELCO,1,0-12m,One year,Fiber optic,Electronic check,1,79.99,77.88,0.774014,61.91,High,High Value,Priority Account Outreach + Custom Retention Offer
+1122-TELCO,7,0-12m,Month-to-month,DSL,Electronic check,2,41.92,303.12,0.772886,32.4,High,Standard Value,Targeted Retention Discount / Plan Check
+1651-TELCO,1,0-12m,Month-to-month,DSL,Mailed check,1,59.21,57.62,0.768074,45.48,High,Standard Value,Targeted Retention Discount / Plan Check
+2836-TELCO,57,49m+,Month-to-month,Fiber optic,Electronic check,2,93.26,5363.63,0.767499,71.58,High,High Value,Priority Account Outreach + Custom Retention Offer
+1603-TELCO,42,25-48m,Month-to-month,Fiber optic,Bank transfer (automatic),3,99.83,4329.56,0.761625,76.03,High,High Value,Priority Account Outreach + Custom Retention Offer
+1845-TELCO,31,25-48m,Month-to-month,DSL,Electronic check,2,62.31,1899.61,0.755263,47.06,High,Standard Value,Targeted Retention Discount / Plan Check
+1704-TELCO,19,13-24m,One year,Fiber optic,Electronic check,2,90.3,1719.29,0.754755,68.15,High,High Value,Priority Account Outreach + Custom Retention Offer
+2069-TELCO,12,0-12m,Month-to-month,DSL,Mailed check,1,63.04,782.04,0.749637,47.26,High,Standard Value,Targeted Retention Discount / Plan Check
+2511-TELCO,34,25-48m,Month-to-month,DSL,Electronic check,2,61.6,2051.65,0.74803,46.08,High,Standard Value,Targeted Retention Discount / Plan Check
+2969-TELCO,52,49m+,Month-to-month,Fiber optic,Electronic check,2,92.61,4764.84,0.742729,68.78,High,High Value,Priority Account Outreach + Custom Retention Offer
+2326-TELCO,16,13-24m,One year,Fiber optic,Electronic check,2,92.67,1479.12,0.742058,68.77,High,High Value,Priority Account Outreach + Custom Retention Offer
+1055-TELCO,12,0-12m,Month-to-month,DSL,Electronic check,2,63.35,747.92,0.738695,46.8,High,Standard Value,Targeted Retention Discount / Plan Check
+2165-TELCO,37,25-48m,Month-to-month,Fiber optic,Bank transfer (automatic),4,105.89,3981.61,0.738637,78.21,High,High Value,Priority Account Outreach + Custom Retention Offer
+1258-TELCO,21,13-24m,Month-to-month,DSL,Electronic check,2,45.05,970.95,0.735301,33.13,High,Standard Value,Targeted Retention Discount / Plan Check
+2834-TELCO,44,25-48m,Month-to-month,Fiber optic,Bank transfer (automatic),1,77.53,3335.41,0.728299,56.47,High,High Value,Priority Account Outreach + Custom Retention Offer
+1972-TELCO,10,0-12m,Month-to-month,DSL,Electronic check,3,50.67,489.49,0.727598,36.87,High,Standard Value,Targeted Retention Discount / Plan Check
+1386-TELCO,13,13-24m,Month-to-month,DSL,Mailed check,1,54.36,721.49,0.726797,39.51,High,Standard Value,Targeted Retention Discount / Plan Check
+1867-TELCO,36,25-48m,Month-to-month,Fiber optic,Mailed check,1,86.93,3211.08,0.717835,62.4,High,High Value,Priority Account Outreach + Custom Retention Offer
+1508-TELCO,30,25-48m,Month-to-month,DSL,Electronic check,0,49.14,1440.87,0.71763,35.26,High,Standard Value,Targeted Retention Discount / Plan Check
+2244-TELCO,43,25-48m,Month-to-month,DSL,Electronic check,0,52.0,2323.95,0.717252,37.3,High,Standard Value,Targeted Retention Discount / Plan Check
+1428-TELCO,13,13-24m,Month-to-month,DSL,Credit card (automatic),2,58.04,737.84,0.716127,41.56,High,Standard Value,Targeted Retention Discount / Plan Check
+1129-TELCO,42,25-48m,Month-to-month,Fiber optic,Bank transfer (automatic),2,90.79,3867.01,0.715738,64.98,High,High Value,Priority Account Outreach + Custom Retention Offer
+2748-TELCO,45,25-48m,Month-to-month,DSL,Electronic check,1,63.91,2793.73,0.713653,45.61,High,Standard Value,Targeted Retention Discount / Plan Check
+2230-TELCO,4,0-12m,One year,Fiber optic,Electronic check,2,83.52,326.36,0.713206,59.57,High,High Value,Priority Account Outreach + Custom Retention Offer
+2299-TELCO,17,13-24m,Month-to-month,DSL,Mailed check,4,82.63,1460.18,0.700477,57.88,High,High Value,Priority Account Outreach + Custom Retention Offer
+1655-TELCO,14,13-24m,One year,Fiber optic,Bank transfer (automatic),2,93.6,1319.0,0.700256,65.54,High,High Value,Priority Account Outreach + Custom Retention Offer
+2394-TELCO,1,0-12m,Month-to-month,DSL,Credit card (automatic),2,41.66,40.98,0.696212,29.0,High,Standard Value,Targeted Retention Discount / Plan Check
+2839-TELCO,1,0-12m,Month-to-month,DSL,Mailed check,1,31.65,32.91,0.692703,21.92,High,Standard Value,Targeted Retention Discount / Plan Check
+1893-TELCO,62,49m+,Month-to-month,Fiber optic,Electronic check,0,78.03,4857.0,0.692206,54.01,High,High Value,Priority Account Outreach + Custom Retention Offer
+2746-TELCO,37,25-48m,One year,Fiber optic,Electronic check,2,90.36,3349.63,0.684073,61.81,High,High Value,Priority Account Outreach + Custom Retention Offer
+1529-TELCO,22,13-24m,Month-to-month,DSL,Bank transfer (automatic),1,51.34,1172.97,0.682063,35.02,High,Standard Value,Targeted Retention Discount / Plan Check
+1702-TELCO,27,25-48m,Month-to-month,DSL,Credit card (automatic),2,55.46,1555.66,0.680177,37.72,High,Standard Value,Targeted Retention Discount / Plan Check
+1459-TELCO,0,0-12m,Month-to-month,No,Electronic check,0,24.88,0.0,0.668221,16.63,High,Standard Value,Targeted Retention Discount / Plan Check
+2724-TELCO,61,49m+,Month-to-month,Fiber optic,Electronic check,2,84.99,5188.3,0.665182,56.53,High,High Value,Priority Account Outreach + Custom Retention Offer
+1218-TELCO,21,13-24m,Month-to-month,DSL,Bank transfer (automatic),2,45.83,956.68,0.665009,30.48,High,Standard Value,Targeted Retention Discount / Plan Check
+1426-TELCO,2,0-12m,Two year,Fiber optic,Electronic check,2,94.89,183.47,0.659179,62.55,High,High Value,Priority Account Outreach + Custom Retention Offer
+1104-TELCO,23,13-24m,Month-to-month,Fiber optic,Credit card (automatic),3,92.78,2183.99,0.649503,60.26,High,High Value,Priority Account Outreach + Custom Retention Offer
+1250-TELCO,17,13-24m,One year,Fiber optic,Mailed check,2,89.61,1501.09,0.646127,57.9,High,High Value,Priority Account Outreach + Custom Retention Offer
+2170-TELCO,19,13-24m,One year,Fiber optic,Bank transfer (automatic),2,93.05,1782.73,0.641626,59.7,High,High Value,Priority Account Outreach + Custom Retention Offer
+2759-TELCO,57,49m+,Month-to-month,DSL,Electronic check,1,65.32,3608.8,0.634448,41.44,High,Standard Value,Targeted Retention Discount / Plan Check
+1117-TELCO,53,49m+,Month-to-month,Fiber optic,Bank transfer (automatic),3,100.57,5347.81,0.634235,63.78,High,High Value,Priority Account Outreach + Custom Retention Offer
+2755-TELCO,36,25-48m,Month-to-month,Fiber optic,Credit card (automatic),3,93.32,3373.01,0.633576,59.13,High,High Value,Priority Account Outreach + Custom Retention Offer
+2662-TELCO,34,25-48m,Month-to-month,DSL,Bank transfer (automatic),1,50.13,1743.62,0.631559,31.66,High,Standard Value,Targeted Retention Discount / Plan Check
+1495-TELCO,29,25-48m,One year,Fiber optic,Electronic check,4,103.67,3004.36,0.630326,65.35,High,High Value,Priority Account Outreach + Custom Retention Offer
+2551-TELCO,25,25-48m,One year,Fiber optic,Bank transfer (automatic),2,90.23,2296.45,0.630053,56.85,High,High Value,Priority Account Outreach + Custom Retention Offer
+2177-TELCO,11,0-12m,One year,DSL,Electronic check,2,65.01,727.16,0.626193,40.71,High,Standard Value,Targeted Retention Discount / Plan Check
+2868-TELCO,63,49m+,Month-to-month,Fiber optic,Electronic check,3,90.54,5665.93,0.623802,56.48,High,High Value,Priority Account Outreach + Custom Retention Offer
+2400-TELCO,1,0-12m,Month-to-month,No,Electronic check,0,28.49,28.43,0.613203,17.47,High,Standard Value,Targeted Retention Discount / Plan Check
+1587-TELCO,26,25-48m,Month-to-month,DSL,Credit card (automatic),1,59.44,1575.79,0.612529,36.41,High,Standard Value,Targeted Retention Discount / Plan Check
+2620-TELCO,48,25-48m,Month-to-month,Fiber optic,Mailed check,1,78.8,3683.83,0.611495,48.19,High,High Value,Priority Account Outreach + Custom Retention Offer
+2680-TELCO,19,13-24m,Month-to-month,DSL,Bank transfer (automatic),2,63.14,1184.76,0.610117,38.52,High,Standard Value,Targeted Retention Discount / Plan Check
+2942-TELCO,19,13-24m,Month-to-month,DSL,Credit card (automatic),4,59.51,1158.13,0.604802,35.99,High,Standard Value,Targeted Retention Discount / Plan Check
+2053-TELCO,70,49m+,Month-to-month,Fiber optic,Electronic check,1,82.77,5848.05,0.60302,49.91,High,High Value,Priority Account Outreach + Custom Retention Offer
+1550-TELCO,23,13-24m,One year,Fiber optic,Bank transfer (automatic),3,103.23,2451.5,0.601952,62.14,High,High Value,Priority Account Outreach + Custom Retention Offer
+2381-TELCO,63,49m+,Month-to-month,Fiber optic,Credit card (automatic),2,92.9,5784.86,0.593221,55.11,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1262-TELCO,56,49m+,Month-to-month,Fiber optic,Bank transfer (automatic),2,93.42,5176.79,0.590052,55.12,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2743-TELCO,11,0-12m,Month-to-month,DSL,Credit card (automatic),2,69.96,741.12,0.576996,40.37,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2104-TELCO,16,13-24m,One year,DSL,Electronic check,3,74.96,1160.65,0.572881,42.94,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2674-TELCO,8,0-12m,Two year,Fiber optic,Electronic check,2,92.37,713.48,0.555337,51.3,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2489-TELCO,56,49m+,Month-to-month,Fiber optic,Bank transfer (automatic),3,94.88,5331.07,0.548704,52.06,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1775-TELCO,44,25-48m,One year,Fiber optic,Electronic check,1,85.44,3660.05,0.542844,46.38,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1419-TELCO,26,25-48m,Month-to-month,DSL,Bank transfer (automatic),2,62.04,1650.58,0.535951,33.25,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1487-TELCO,25,25-48m,One year,DSL,Electronic check,2,66.9,1613.72,0.535805,35.85,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1304-TELCO,22,13-24m,Month-to-month,DSL,Bank transfer (automatic),5,60.76,1320.2,0.529431,32.17,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2736-TELCO,15,13-24m,One year,DSL,Electronic check,1,60.1,913.0,0.527895,31.73,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2001-TELCO,27,25-48m,Month-to-month,DSL,Credit card (automatic),1,38.5,1047.24,0.521254,20.07,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2239-TELCO,56,49m+,Month-to-month,Fiber optic,Credit card (automatic),2,89.99,4976.65,0.51067,45.96,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1197-TELCO,11,0-12m,One year,Fiber optic,Mailed check,0,75.33,818.39,0.509296,38.37,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2941-TELCO,40,25-48m,Month-to-month,DSL,Mailed check,4,85.2,3544.0,0.49221,41.94,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2876-TELCO,68,49m+,Month-to-month,Fiber optic,Mailed check,0,78.95,5548.96,0.477788,37.72,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2441-TELCO,13,13-24m,Two year,Fiber optic,Bank transfer (automatic),1,78.68,1029.03,0.460698,36.25,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1112-TELCO,48,25-48m,Month-to-month,DSL,Mailed check,2,68.54,3252.08,0.456421,31.28,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2926-TELCO,23,13-24m,Two year,Fiber optic,Bank transfer (automatic),2,98.86,2280.62,0.432309,42.74,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2648-TELCO,54,49m+,Month-to-month,DSL,Bank transfer (automatic),0,51.24,2724.29,0.425395,21.8,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1605-TELCO,44,25-48m,One year,Fiber optic,Electronic check,1,84.48,3597.75,0.416315,35.17,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1754-TELCO,27,25-48m,Month-to-month,DSL,Mailed check,2,61.61,1648.16,0.415297,25.59,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2721-TELCO,29,25-48m,One year,Fiber optic,Mailed check,4,97.15,2766.61,0.412986,40.12,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2370-TELCO,41,25-48m,Two year,Fiber optic,Electronic check,1,85.04,3610.31,0.41232,35.06,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2582-TELCO,21,13-24m,Month-to-month,DSL,Credit card (automatic),4,75.52,1542.1,0.403216,30.45,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1636-TELCO,29,25-48m,One year,Fiber optic,Credit card (automatic),4,102.1,3062.21,0.401803,41.02,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2628-TELCO,48,25-48m,Month-to-month,DSL,Mailed check,3,74.83,3545.87,0.401048,30.01,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2020-TELCO,3,0-12m,Month-to-month,No,Credit card (automatic),0,25.79,78.07,0.393931,10.16,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1933-TELCO,28,25-48m,Two year,DSL,Electronic check,3,72.79,2090.7,0.384748,28.01,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2827-TELCO,47,25-48m,One year,Fiber optic,Bank transfer (automatic),1,88.83,4185.97,0.380835,33.83,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1028-TELCO,26,25-48m,One year,DSL,Electronic check,3,70.64,1870.55,0.378061,26.71,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1872-TELCO,16,13-24m,Month-to-month,No,Electronic check,0,20.96,346.31,0.377117,7.9,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1179-TELCO,36,25-48m,Month-to-month,No,Electronic check,0,18.25,665.99,0.376998,6.88,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1161-TELCO,38,25-48m,Two year,Fiber optic,Electronic check,1,81.66,3045.47,0.376538,30.75,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1690-TELCO,70,49m+,Month-to-month,Fiber optic,Credit card (automatic),3,100.23,6979.84,0.360787,36.16,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2654-TELCO,23,13-24m,Month-to-month,No,Electronic check,0,22.06,512.36,0.360396,7.95,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2195-TELCO,35,25-48m,One year,DSL,Electronic check,3,68.54,2464.67,0.360306,24.7,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+1758-TELCO,41,25-48m,One year,Fiber optic,Bank transfer (automatic),2,80.81,3287.8,0.35588,28.76,Medium,High Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2871-TELCO,9,0-12m,One year,DSL,Bank transfer (automatic),1,51.71,464.74,0.352771,18.24,Medium,Standard Value,Proactive Engagement / Auto-Pay & Bundle Nudge
+2005-TELCO,13,13-24m,Two year,Fiber optic,Credit card (automatic),2,88.27,1132.92,0.348629,30.77,Low,High Value,Standard Monitoring
+2594-TELCO,14,13-24m,Month-to-month,No,Bank transfer (automatic),0,31.31,420.88,0.348428,10.91,Low,Standard Value,Standard Monitoring
+1477-TELCO,26,25-48m,One year,Fiber optic,Mailed check,4,108.59,2883.55,0.348414,37.83,Low,High Value,Standard Monitoring
+2532-TELCO,41,25-48m,Month-to-month,DSL,Bank transfer (automatic),3,70.25,2914.38,0.344765,24.22,Low,High Value,Standard Monitoring
+2040-TELCO,21,13-24m,Two year,Fiber optic,Mailed check,4,105.76,2309.66,0.334797,35.41,Low,High Value,Standard Monitoring
+2807-TELCO,35,25-48m,Month-to-month,DSL,Credit card (automatic),0,26.78,945.12,0.330265,8.84,Low,Standard Value,Standard Monitoring
+2380-TELCO,53,49m+,Month-to-month,DSL,Mailed check,4,85.49,4352.16,0.329904,28.2,Low,High Value,Standard Monitoring
+1510-TELCO,13,13-24m,Month-to-month,No,Bank transfer (automatic),0,22.2,285.4,0.324793,7.21,Low,Standard Value,Standard Monitoring
+1906-TELCO,21,13-24m,One year,DSL,Bank transfer (automatic),2,59.28,1224.31,0.320183,18.98,Low,Standard Value,Standard Monitoring
+1184-TELCO,13,13-24m,Two year,DSL,Electronic check,1,58.41,760.81,0.319643,18.67,Low,Standard Value,Standard Monitoring
+1792-TELCO,15,13-24m,Two year,DSL,Electronic check,2,47.77,717.96,0.315024,15.05,Low,Standard Value,Standard Monitoring
+2032-TELCO,51,49m+,Month-to-month,DSL,Credit card (automatic),2,66.34,3383.76,0.309679,20.54,Low,Standard Value,Standard Monitoring
+1379-TELCO,16,13-24m,Two year,DSL,Electronic check,3,72.26,1145.16,0.30462,22.01,Low,High Value,Standard Monitoring
+1152-TELCO,18,13-24m,Two year,Fiber optic,Bank transfer (automatic),3,91.4,1658.47,0.302494,27.65,Low,High Value,Standard Monitoring
+1889-TELCO,40,25-48m,One year,Fiber optic,Bank transfer (automatic),2,87.05,3556.82,0.301357,26.23,Low,High Value,Standard Monitoring
+1742-TELCO,58,49m+,Month-to-month,DSL,Bank transfer (automatic),4,84.67,5000.9,0.29916,25.33,Low,High Value,Standard Monitoring
+2543-TELCO,22,13-24m,Two year,DSL,Electronic check,2,72.07,1589.34,0.296148,21.34,Low,High Value,Standard Monitoring
+2482-TELCO,67,49m+,One year,Fiber optic,Electronic check,1,80.79,5370.58,0.292828,23.66,Low,High Value,Standard Monitoring
+2129-TELCO,46,25-48m,One year,Fiber optic,Credit card (automatic),0,66.21,2969.16,0.28325,18.75,Low,Standard Value,Standard Monitoring
+2846-TELCO,34,25-48m,Month-to-month,No,Electronic check,0,18.59,622.59,0.279423,5.19,Low,Standard Value,Standard Monitoring
+2411-TELCO,41,25-48m,Two year,Fiber optic,Electronic check,3,98.43,4114.8,0.276554,27.22,Low,High Value,Standard Monitoring
+1578-TELCO,39,25-48m,Two year,Fiber optic,Electronic check,3,93.65,3524.57,0.276313,25.88,Low,High Value,Standard Monitoring
+1043-TELCO,21,13-24m,Month-to-month,No,Credit card (automatic),0,25.74,551.03,0.273201,7.03,Low,Standard Value,Standard Monitoring
+1476-TELCO,38,25-48m,Two year,Fiber optic,Electronic check,6,115.86,4472.94,0.272209,31.54,Low,High Value,Standard Monitoring
+1202-TELCO,55,49m+,Two year,Fiber optic,Electronic check,2,89.69,4921.31,0.270529,24.26,Low,High Value,Standard Monitoring
+1915-TELCO,13,13-24m,Month-to-month,No,Credit card (automatic),0,29.63,400.37,0.270024,8.0,Low,Standard Value,Standard Monitoring
+1612-TELCO,10,0-12m,Month-to-month,No,Credit card (automatic),0,18.25,189.02,0.268045,4.89,Low,Standard Value,Standard Monitoring
+1350-TELCO,53,49m+,One year,DSL,Electronic check,2,72.32,3910.74,0.264847,19.15,Low,High Value,Standard Monitoring
+1186-TELCO,39,25-48m,One year,DSL,Electronic check,3,48.83,1905.3,0.264111,12.9,Low,Standard Value,Standard Monitoring
+2041-TELCO,66,49m+,Two year,Fiber optic,Electronic check,2,97.55,6626.27,0.260389,25.4,Low,High Value,Standard Monitoring
+2707-TELCO,53,49m+,Month-to-month,DSL,Credit card (automatic),2,66.79,3665.99,0.258297,17.25,Low,Standard Value,Standard Monitoring
+2415-TELCO,40,25-48m,One year,DSL,Bank transfer (automatic),1,62.35,2526.43,0.255487,15.93,Low,Standard Value,Standard Monitoring
+1883-TELCO,28,25-48m,Two year,Fiber optic,Bank transfer (automatic),3,93.85,2653.45,0.254446,23.88,Low,High Value,Standard Monitoring
+2407-TELCO,49,49m+,One year,Fiber optic,Credit card (automatic),1,83.66,4103.94,0.25387,21.24,Low,High Value,Standard Monitoring
+2061-TELCO,51,49m+,Month-to-month,DSL,Credit card (automatic),2,68.67,3585.31,0.247531,17.0,Low,Standard Value,Standard Monitoring
+2710-TELCO,16,13-24m,Month-to-month,No,Credit card (automatic),0,21.75,334.08,0.246912,5.37,Low,Standard Value,Standard Monitoring
+2726-TELCO,24,13-24m,Two year,Fiber optic,Bank transfer (automatic),4,107.04,2508.2,0.244075,26.13,Low,High Value,Standard Monitoring
+1913-TELCO,38,25-48m,Two year,Fiber optic,Electronic check,2,85.3,3164.97,0.242989,20.73,Low,High Value,Standard Monitoring
+2210-TELCO,49,49m+,Month-to-month,DSL,Credit card (automatic),3,46.17,2263.76,0.240664,11.11,Low,Standard Value,Standard Monitoring
+2541-TELCO,3,0-12m,Two year,DSL,Bank transfer (automatic),2,61.05,177.11,0.236413,14.43,Low,Standard Value,Standard Monitoring
+2788-TELCO,15,13-24m,One year,DSL,Bank transfer (automatic),2,46.76,690.3,0.233518,10.92,Low,Standard Value,Standard Monitoring
+1249-TELCO,12,0-12m,Month-to-month,No,Mailed check,0,18.25,225.33,0.233443,4.26,Low,Standard Value,Standard Monitoring
+1251-TELCO,22,13-24m,Month-to-month,No,Credit card (automatic),0,18.25,391.76,0.227997,4.16,Low,Standard Value,Standard Monitoring
+1985-TELCO,69,49m+,One year,Fiber optic,Electronic check,4,104.99,7092.98,0.227696,23.91,Low,High Value,Standard Monitoring
+1991-TELCO,63,49m+,Month-to-month,DSL,Credit card (automatic),3,75.77,4835.94,0.227138,17.21,Low,High Value,Standard Monitoring
+2905-TELCO,27,25-48m,Month-to-month,No,Credit card (automatic),0,18.25,483.34,0.218189,3.98,Low,Standard Value,Standard Monitoring
+2843-TELCO,48,25-48m,Month-to-month,DSL,Mailed check,2,61.39,2985.28,0.217703,13.36,Low,Standard Value,Standard Monitoring
+1590-TELCO,31,25-48m,One year,DSL,Bank transfer (automatic),1,60.66,1946.06,0.217375,13.19,Low,Standard Value,Standard Monitoring
+2126-TELCO,52,49m+,One year,Fiber optic,Credit card (automatic),2,88.69,4789.8,0.215828,19.14,Low,High Value,Standard Monitoring
+2471-TELCO,34,25-48m,One year,DSL,Bank transfer (automatic),3,48.89,1678.0,0.215637,10.54,Low,Standard Value,Standard Monitoring
+2995-TELCO,55,49m+,Two year,Fiber optic,Electronic check,1,88.56,4862.12,0.214751,19.02,Low,High Value,Standard Monitoring
+1313-TELCO,36,25-48m,One year,DSL,Bank transfer (automatic),4,80.9,2807.85,0.214051,17.32,Low,High Value,Standard Monitoring
+1629-TELCO,52,49m+,Two year,Fiber optic,Electronic check,2,93.87,4889.91,0.213136,20.01,Low,High Value,Standard Monitoring
+2948-TELCO,31,25-48m,Month-to-month,No,Mailed check,0,21.38,682.1,0.208519,4.46,Low,Standard Value,Standard Monitoring
+2804-TELCO,50,49m+,One year,Fiber optic,Credit card (automatic),2,90.63,4528.86,0.204584,18.54,Low,High Value,Standard Monitoring
+2313-TELCO,51,49m+,Month-to-month,DSL,Credit card (automatic),2,62.54,3297.81,0.204396,12.78,Low,Standard Value,Standard Monitoring
+2778-TELCO,56,49m+,Month-to-month,DSL,Mailed check,3,75.95,4172.67,0.204295,15.52,Low,High Value,Standard Monitoring
+2886-TELCO,39,25-48m,Two year,DSL,Electronic check,1,62.78,2530.76,0.203513,12.78,Low,Standard Value,Standard Monitoring
+1643-TELCO,38,25-48m,Two year,Fiber optic,Credit card (automatic),3,98.5,3787.16,0.202574,19.95,Low,High Value,Standard Monitoring
+2950-TELCO,31,25-48m,Two year,DSL,Electronic check,2,37.58,1119.88,0.201706,7.58,Low,Standard Value,Standard Monitoring
+1244-TELCO,24,13-24m,Two year,Fiber optic,Mailed check,3,94.45,2224.59,0.200379,18.93,Low,High Value,Standard Monitoring
+1799-TELCO,58,49m+,Two year,Fiber optic,Electronic check,0,73.13,4152.39,0.19988,14.62,Low,High Value,Standard Monitoring
+1639-TELCO,31,25-48m,Month-to-month,No,Bank transfer (automatic),0,20.75,619.59,0.192653,4.0,Low,Standard Value,Standard Monitoring
+1839-TELCO,53,49m+,Two year,Fiber optic,Electronic check,5,106.29,5537.01,0.192505,20.46,Low,High Value,Standard Monitoring
+2555-TELCO,35,25-48m,Month-to-month,No,Bank transfer (automatic),0,21.68,773.77,0.191676,4.16,Low,Standard Value,Standard Monitoring
+1227-TELCO,62,49m+,Two year,Fiber optic,Electronic check,3,94.67,6029.73,0.190529,18.04,Low,High Value,Standard Monitoring
+1912-TELCO,62,49m+,One year,DSL,Electronic check,1,61.44,3708.9,0.188375,11.57,Low,Standard Value,Standard Monitoring
+1679-TELCO,52,49m+,One year,Fiber optic,Bank transfer (automatic),3,92.11,4677.55,0.188353,17.35,Low,High Value,Standard Monitoring
+2711-TELCO,20,13-24m,Month-to-month,No,Credit card (automatic),0,18.64,383.88,0.184665,3.44,Low,Standard Value,Standard Monitoring
+2579-TELCO,13,13-24m,Month-to-month,No,Mailed check,0,22.42,291.25,0.184633,4.14,Low,Standard Value,Standard Monitoring
+1734-TELCO,27,25-48m,Two year,Fiber optic,Credit card (automatic),4,106.76,2984.66,0.184446,19.69,Low,High Value,Standard Monitoring
+2775-TELCO,62,49m+,One year,Fiber optic,Credit card (automatic),3,105.43,6351.99,0.182612,19.25,Low,High Value,Standard Monitoring
+2289-TELCO,46,25-48m,Two year,Fiber optic,Electronic check,2,83.6,3782.29,0.17838,14.91,Low,High Value,Standard Monitoring
+1246-TELCO,4,0-12m,Two year,DSL,Mailed check,2,61.12,251.45,0.177361,10.84,Low,Standard Value,Standard Monitoring
+2945-TELCO,66,49m+,Two year,Fiber optic,Electronic check,3,99.26,6776.44,0.175849,17.45,Low,High Value,Standard Monitoring
+2219-TELCO,56,49m+,Month-to-month,DSL,Credit card (automatic),2,44.14,2471.7,0.174235,7.69,Low,Standard Value,Standard Monitoring
+2353-TELCO,35,25-48m,Two year,DSL,Electronic check,1,52.93,1817.71,0.17181,9.09,Low,Standard Value,Standard Monitoring
+2614-TELCO,25,25-48m,Month-to-month,No,Bank transfer (automatic),0,18.25,458.81,0.16863,3.08,Low,Standard Value,Standard Monitoring
+1968-TELCO,59,49m+,One year,DSL,Electronic check,3,78.54,4474.8,0.165795,13.02,Low,High Value,Standard Monitoring
+2241-TELCO,36,25-48m,Two year,Fiber optic,Bank transfer (automatic),2,86.81,3202.47,0.165617,14.38,Low,High Value,Standard Monitoring
+2294-TELCO,37,25-48m,Two year,DSL,Bank transfer (automatic),2,75.71,2803.26,0.164913,12.49,Low,High Value,Standard Monitoring
+1363-TELCO,44,25-48m,Month-to-month,No,Mailed check,0,22.2,993.24,0.163579,3.63,Low,Standard Value,Standard Monitoring
+2966-TELCO,52,49m+,Two year,Fiber optic,Electronic check,2,86.6,4638.42,0.163517,14.16,Low,High Value,Standard Monitoring
+2699-TELCO,37,25-48m,One year,DSL,Bank transfer (automatic),3,71.58,2633.08,0.162251,11.61,Low,High Value,Standard Monitoring
+1001-TELCO,52,49m+,Month-to-month,DSL,Credit card (automatic),2,42.82,2259.84,0.16203,6.94,Low,Standard Value,Standard Monitoring
+1846-TELCO,42,25-48m,Two year,Fiber optic,Mailed check,3,105.26,4448.19,0.160489,16.89,Low,High Value,Standard Monitoring
+2367-TELCO,62,49m+,One year,DSL,Electronic check,2,71.45,4403.63,0.157845,11.28,Low,High Value,Standard Monitoring
+2320-TELCO,44,25-48m,Two year,Fiber optic,Credit card (automatic),3,97.74,4439.62,0.157336,15.38,Low,High Value,Standard Monitoring
+2443-TELCO,21,13-24m,Two year,DSL,Bank transfer (automatic),2,57.22,1201.27,0.156595,8.96,Low,Standard Value,Standard Monitoring
+2337-TELCO,13,13-24m,Two year,DSL,Mailed check,1,59.68,746.88,0.155318,9.27,Low,Standard Value,Standard Monitoring
+1791-TELCO,32,25-48m,Two year,Fiber optic,Mailed check,1,78.64,2478.05,0.155052,12.19,Low,High Value,Standard Monitoring
+1930-TELCO,37,25-48m,One year,DSL,Bank transfer (automatic),2,47.44,1731.34,0.153971,7.3,Low,Standard Value,Standard Monitoring
+2112-TELCO,15,13-24m,One year,No,Electronic check,0,23.05,349.75,0.151873,3.5,Low,Standard Value,Standard Monitoring
+1282-TELCO,28,25-48m,Two year,DSL,Bank transfer (automatic),1,54.13,1471.62,0.151436,8.2,Low,Standard Value,Standard Monitoring
+1066-TELCO,66,49m+,One year,DSL,Electronic check,1,55.51,3539.71,0.1509,8.38,Low,Standard Value,Standard Monitoring
+1275-TELCO,50,49m+,Two year,Fiber optic,Mailed check,2,83.29,4129.01,0.149899,12.49,Low,High Value,Standard Monitoring
+1962-TELCO,19,13-24m,One year,DSL,Credit card (automatic),3,43.83,836.5,0.14545,6.38,Low,Standard Value,Standard Monitoring
+1392-TELCO,29,25-48m,Two year,DSL,Bank transfer (automatic),2,65.43,1879.41,0.142774,9.34,Low,Standard Value,Standard Monitoring
+1280-TELCO,65,49m+,Month-to-month,DSL,Credit card (automatic),3,69.66,4604.48,0.140382,9.78,Low,Standard Value,Standard Monitoring
+2348-TELCO,33,25-48m,Two year,Fiber optic,Credit card (automatic),2,91.45,3079.48,0.137021,12.53,Low,High Value,Standard Monitoring
+2949-TELCO,44,25-48m,Two year,Fiber optic,Bank transfer (automatic),0,72.98,3126.16,0.135582,9.89,Low,High Value,Standard Monitoring
+1696-TELCO,48,25-48m,One year,DSL,Bank transfer (automatic),5,90.01,4487.82,0.135306,12.18,Low,High Value,Standard Monitoring
+1728-TELCO,39,25-48m,Two year,Fiber optic,Bank transfer (automatic),1,80.34,3021.28,0.135304,10.87,Low,High Value,Standard Monitoring
+2817-TELCO,59,49m+,Month-to-month,DSL,Credit card (automatic),3,51.16,3044.32,0.135244,6.92,Low,Standard Value,Standard Monitoring
+1718-TELCO,65,49m+,Month-to-month,DSL,Bank transfer (automatic),4,56.19,3715.84,0.135088,7.59,Low,Standard Value,Standard Monitoring
+1703-TELCO,36,25-48m,Two year,Fiber optic,Credit card (automatic),3,91.4,3303.33,0.134795,12.32,Low,High Value,Standard Monitoring
+2375-TELCO,63,49m+,Two year,Fiber optic,Electronic check,3,94.77,6179.49,0.13287,12.59,Low,High Value,Standard Monitoring
+1945-TELCO,56,49m+,Two year,Fiber optic,Bank transfer (automatic),2,89.68,4841.1,0.13185,11.82,Low,High Value,Standard Monitoring
+2044-TELCO,13,13-24m,One year,No,Credit card (automatic),0,23.51,304.47,0.129683,3.05,Low,Standard Value,Standard Monitoring
+1486-TELCO,55,49m+,Two year,Fiber optic,Bank transfer (automatic),2,90.54,5094.17,0.126172,11.42,Low,High Value,Standard Monitoring
+1661-TELCO,28,25-48m,One year,DSL,Mailed check,2,65.69,1854.03,0.126125,8.29,Low,Standard Value,Standard Monitoring
+1299-TELCO,49,49m+,Month-to-month,No,Bank transfer (automatic),0,21.15,1009.63,0.125298,2.65,Low,Standard Value,Standard Monitoring
+2544-TELCO,14,13-24m,Two year,DSL,Mailed check,1,52.53,709.04,0.121645,6.39,Low,Standard Value,Standard Monitoring
+2255-TELCO,5,0-12m,Two year,DSL,Credit card (automatic),3,69.68,357.26,0.118486,8.26,Low,Standard Value,Standard Monitoring
+2985-TELCO,41,25-48m,One year,DSL,Bank transfer (automatic),2,63.25,2649.77,0.116733,7.38,Low,Standard Value,Standard Monitoring
+2159-TELCO,7,0-12m,Two year,DSL,Mailed check,4,79.23,566.01,0.116571,9.24,Low,High Value,Standard Monitoring
+2691-TELCO,66,49m+,One year,Fiber optic,Bank transfer (automatic),2,89.72,6008.45,0.115238,10.34,Low,High Value,Standard Monitoring
+1231-TELCO,32,25-48m,Two year,DSL,Credit card (automatic),1,63.48,1952.18,0.115118,7.31,Low,Standard Value,Standard Monitoring
+2405-TELCO,11,0-12m,One year,DSL,Credit card (automatic),3,41.74,475.78,0.113976,4.76,Low,Standard Value,Standard Monitoring
+2690-TELCO,44,25-48m,One year,DSL,Bank transfer (automatic),2,43.42,1865.31,0.113965,4.95,Low,Standard Value,Standard Monitoring
+2019-TELCO,57,49m+,Two year,Fiber optic,Credit card (automatic),1,77.13,4456.54,0.110393,8.51,Low,High Value,Standard Monitoring
+1073-TELCO,65,49m+,One year,DSL,Electronic check,2,44.97,2922.58,0.110262,4.96,Low,Standard Value,Standard Monitoring
+2308-TELCO,44,25-48m,One year,DSL,Bank transfer (automatic),3,49.48,2255.86,0.109351,5.41,Low,Standard Value,Standard Monitoring
+1637-TELCO,71,49m+,Month-to-month,DSL,Mailed check,2,52.83,3808.98,0.107929,5.7,Low,Standard Value,Standard Monitoring
+2698-TELCO,32,25-48m,One year,DSL,Bank transfer (automatic),2,42.7,1375.16,0.105123,4.49,Low,Standard Value,Standard Monitoring
+2821-TELCO,52,49m+,Two year,Fiber optic,Mailed check,1,81.21,4286.11,0.103595,8.41,Low,High Value,Standard Monitoring
+2011-TELCO,55,49m+,Two year,Fiber optic,Mailed check,1,77.93,4235.45,0.100693,7.85,Low,High Value,Standard Monitoring
+2564-TELCO,44,25-48m,Two year,DSL,Bank transfer (automatic),2,67.11,2857.03,0.10021,6.73,Low,Standard Value,Standard Monitoring
+1051-TELCO,10,0-12m,One year,No,Mailed check,0,19.44,192.36,0.099648,1.94,Low,Standard Value,Standard Monitoring
+2374-TELCO,50,49m+,Month-to-month,No,Mailed check,0,27.74,1402.96,0.098252,2.73,Low,Standard Value,Standard Monitoring
+1358-TELCO,43,25-48m,Two year,DSL,Mailed check,3,70.18,2988.78,0.098049,6.88,Low,High Value,Standard Monitoring
+1142-TELCO,41,25-48m,One year,DSL,Credit card (automatic),1,54.37,2278.89,0.097586,5.31,Low,Standard Value,Standard Monitoring
+1196-TELCO,70,49m+,Two year,Fiber optic,Bank transfer (automatic),1,86.69,6267.87,0.096612,8.38,Low,High Value,Standard Monitoring
+2527-TELCO,60,49m+,One year,DSL,Credit card (automatic),2,62.44,3759.11,0.09504,5.93,Low,Standard Value,Standard Monitoring
+1342-TELCO,69,49m+,Month-to-month,DSL,Credit card (automatic),2,61.07,4229.49,0.0936,5.72,Low,Standard Value,Standard Monitoring
+1029-TELCO,68,49m+,Two year,Fiber optic,Electronic check,2,87.54,5867.02,0.093582,8.19,Low,High Value,Standard Monitoring
+2366-TELCO,64,49m+,Two year,Fiber optic,Mailed check,0,76.71,4847.38,0.092376,7.09,Low,High Value,Standard Monitoring
+2657-TELCO,45,25-48m,Month-to-month,No,Credit card (automatic),0,20.8,913.43,0.09115,1.9,Low,Standard Value,Standard Monitoring
+1245-TELCO,7,0-12m,One year,No,Bank transfer (automatic),0,18.62,130.95,0.089504,1.67,Low,Standard Value,Standard Monitoring
+2086-TELCO,67,49m+,Month-to-month,DSL,Bank transfer (automatic),5,66.26,4317.72,0.089066,5.9,Low,Standard Value,Standard Monitoring
+1311-TELCO,25,25-48m,Two year,DSL,Mailed check,2,52.65,1346.23,0.088404,4.65,Low,Standard Value,Standard Monitoring
+2284-TELCO,64,49m+,Two year,Fiber optic,Mailed check,5,115.22,7414.97,0.08738,10.07,Low,High Value,Standard Monitoring
+1509-TELCO,50,49m+,Month-to-month,No,Mailed check,0,20.57,1013.15,0.08684,1.79,Low,Standard Value,Standard Monitoring
+1018-TELCO,40,25-48m,Two year,DSL,Credit card (automatic),2,63.41,2592.48,0.086201,5.47,Low,Standard Value,Standard Monitoring
+1034-TELCO,40,25-48m,One year,DSL,Credit card (automatic),2,45.55,1773.06,0.085071,3.87,Low,Standard Value,Standard Monitoring
+2161-TELCO,56,49m+,Two year,Fiber optic,Bank transfer (automatic),2,83.98,4783.92,0.083854,7.04,Low,High Value,Standard Monitoring
+1125-TELCO,59,49m+,Two year,Fiber optic,Mailed check,1,76.96,4661.79,0.08383,6.45,Low,High Value,Standard Monitoring
+1365-TELCO,16,13-24m,Two year,No,Electronic check,0,32.38,535.34,0.082805,2.68,Low,Standard Value,Standard Monitoring
+1800-TELCO,42,25-48m,Two year,DSL,Mailed check,3,66.64,2769.09,0.081314,5.42,Low,Standard Value,Standard Monitoring
+2946-TELCO,72,49m+,Two year,Fiber optic,Mailed check,1,81.31,5930.18,0.079533,6.47,Low,High Value,Standard Monitoring
+2062-TELCO,68,49m+,Two year,Fiber optic,Mailed check,1,87.75,6131.76,0.078574,6.89,Low,High Value,Standard Monitoring
+2162-TELCO,63,49m+,Two year,Fiber optic,Mailed check,3,99.74,6352.48,0.078514,7.83,Low,High Value,Standard Monitoring
+1496-TELCO,59,49m+,Two year,Fiber optic,Bank transfer (automatic),6,114.95,6545.47,0.077773,8.94,Low,High Value,Standard Monitoring
+2252-TELCO,50,49m+,Two year,DSL,Electronic check,6,96.16,4923.98,0.076443,7.35,Low,High Value,Standard Monitoring
+2619-TELCO,68,49m+,Two year,Fiber optic,Mailed check,3,94.59,6181.55,0.069734,6.6,Low,High Value,Standard Monitoring
+2635-TELCO,53,49m+,Two year,Fiber optic,Mailed check,2,89.25,4626.76,0.069029,6.16,Low,High Value,Standard Monitoring
+1941-TELCO,17,13-24m,One year,No,Credit card (automatic),0,21.77,366.12,0.067749,1.47,Low,Standard Value,Standard Monitoring
+2728-TELCO,29,25-48m,Two year,DSL,Credit card (automatic),2,43.67,1250.72,0.067302,2.94,Low,Standard Value,Standard Monitoring
+1335-TELCO,60,49m+,Two year,Fiber optic,Mailed check,1,80.52,4968.76,0.06682,5.38,Low,High Value,Standard Monitoring
+1974-TELCO,20,13-24m,One year,No,Bank transfer (automatic),0,20.65,402.49,0.066421,1.37,Low,Standard Value,Standard Monitoring
+1802-TELCO,68,49m+,One year,DSL,Credit card (automatic),0,56.46,3853.1,0.065585,3.7,Low,Standard Value,Standard Monitoring
+1020-TELCO,33,25-48m,Two year,No,Electronic check,0,18.48,594.04,0.065328,1.21,Low,Standard Value,Standard Monitoring
+2158-TELCO,54,49m+,Two year,DSL,Credit card (automatic),1,62.73,3331.61,0.065276,4.09,Low,Standard Value,Standard Monitoring
+2300-TELCO,37,25-48m,Two year,DSL,Mailed check,3,48.92,1818.77,0.063077,3.09,Low,Standard Value,Standard Monitoring
+2248-TELCO,72,49m+,Two year,DSL,Electronic check,2,62.0,4314.24,0.062578,3.88,Low,Standard Value,Standard Monitoring
+1267-TELCO,61,49m+,One year,DSL,Credit card (automatic),2,70.58,4418.98,0.061252,4.32,Low,High Value,Standard Monitoring
+1478-TELCO,52,49m+,Two year,Fiber optic,Credit card (automatic),3,91.72,4640.16,0.059678,5.47,Low,High Value,Standard Monitoring
+2585-TELCO,38,25-48m,One year,No,Electronic check,0,20.19,776.47,0.056622,1.14,Low,Standard Value,Standard Monitoring
+1796-TELCO,44,25-48m,Two year,DSL,Credit card (automatic),1,51.13,2196.59,0.056398,2.88,Low,Standard Value,Standard Monitoring
+2678-TELCO,69,49m+,Two year,Fiber optic,Bank transfer (automatic),3,97.38,6610.17,0.056351,5.49,Low,High Value,Standard Monitoring
+2816-TELCO,57,49m+,Two year,DSL,Bank transfer (automatic),3,72.06,3957.46,0.052794,3.8,Low,High Value,Standard Monitoring
+2052-TELCO,53,49m+,Two year,DSL,Bank transfer (automatic),2,67.44,3600.65,0.052351,3.53,Low,Standard Value,Standard Monitoring
+2183-TELCO,59,49m+,Two year,DSL,Electronic check,2,44.41,2594.36,0.051887,2.3,Low,Standard Value,Standard Monitoring
+2064-TELCO,60,49m+,Two year,DSL,Electronic check,2,67.07,3927.85,0.051375,3.45,Low,Standard Value,Standard Monitoring
+1965-TELCO,58,49m+,Two year,DSL,Credit card (automatic),2,68.36,3991.36,0.0499,3.41,Low,Standard Value,Standard Monitoring
+1705-TELCO,41,25-48m,One year,No,Mailed check,0,19.38,765.58,0.048936,0.95,Low,Standard Value,Standard Monitoring
+1047-TELCO,72,49m+,Two year,Fiber optic,Credit card (automatic),0,68.45,4829.16,0.04804,3.29,Low,Standard Value,Standard Monitoring
+2828-TELCO,67,49m+,Two year,Fiber optic,Mailed check,3,94.9,6355.72,0.047857,4.54,Low,High Value,Standard Monitoring
+2295-TELCO,59,49m+,Two year,DSL,Electronic check,3,70.75,4013.1,0.04743,3.36,Low,High Value,Standard Monitoring
+2652-TELCO,45,25-48m,Two year,DSL,Bank transfer (automatic),3,51.52,2303.32,0.046288,2.38,Low,Standard Value,Standard Monitoring
+1801-TELCO,67,49m+,Two year,Fiber optic,Mailed check,2,89.63,5838.65,0.044134,3.96,Low,High Value,Standard Monitoring
+1593-TELCO,54,49m+,Two year,DSL,Bank transfer (automatic),2,63.64,3344.36,0.043806,2.79,Low,Standard Value,Standard Monitoring
+2981-TELCO,44,25-48m,Two year,DSL,Mailed check,2,59.68,2526.48,0.043333,2.59,Low,Standard Value,Standard Monitoring
+1555-TELCO,34,25-48m,One year,No,Bank transfer (automatic),0,21.31,699.68,0.042465,0.9,Low,Standard Value,Standard Monitoring
+1583-TELCO,55,49m+,One year,DSL,Bank transfer (automatic),3,70.21,3726.55,0.042271,2.97,Low,High Value,Standard Monitoring
+1504-TELCO,54,49m+,One year,DSL,Mailed check,3,51.76,2877.77,0.041825,2.16,Low,Standard Value,Standard Monitoring
+2533-TELCO,18,13-24m,Two year,No,Credit card (automatic),0,26.43,480.77,0.040332,1.07,Low,Standard Value,Standard Monitoring
+1940-TELCO,58,49m+,One year,DSL,Bank transfer (automatic),3,49.37,2880.77,0.040151,1.98,Low,Standard Value,Standard Monitoring
+1566-TELCO,51,49m+,One year,DSL,Bank transfer (automatic),3,52.22,2613.91,0.03964,2.07,Low,Standard Value,Standard Monitoring
+2087-TELCO,56,49m+,Two year,DSL,Bank transfer (automatic),1,60.05,3328.4,0.039431,2.37,Low,Standard Value,Standard Monitoring
+2393-TELCO,34,25-48m,Two year,No,Mailed check,0,28.84,1018.08,0.038762,1.12,Low,Standard Value,Standard Monitoring
+2672-TELCO,69,49m+,One year,DSL,Bank transfer (automatic),2,45.4,3125.74,0.038237,1.74,Low,Standard Value,Standard Monitoring
+2765-TELCO,56,49m+,One year,DSL,Bank transfer (automatic),2,44.04,2395.51,0.037816,1.67,Low,Standard Value,Standard Monitoring
+1958-TELCO,65,49m+,Two year,DSL,Bank transfer (automatic),5,91.4,5894.58,0.037774,3.45,Low,High Value,Standard Monitoring
+1842-TELCO,48,25-48m,Two year,DSL,Bank transfer (automatic),1,37.5,1784.01,0.037367,1.4,Low,Standard Value,Standard Monitoring
+2153-TELCO,56,49m+,One year,No,Electronic check,0,18.25,984.57,0.036385,0.66,Low,Standard Value,Standard Monitoring
+1012-TELCO,27,25-48m,One year,No,Credit card (automatic),0,24.93,685.28,0.036305,0.91,Low,Standard Value,Standard Monitoring
+2247-TELCO,42,25-48m,Two year,No,Electronic check,0,28.25,1202.88,0.036031,1.02,Low,Standard Value,Standard Monitoring
+2426-TELCO,59,49m+,Two year,Fiber optic,Mailed check,2,89.27,5115.44,0.036015,3.22,Low,High Value,Standard Monitoring
+1326-TELCO,37,25-48m,Two year,DSL,Credit card (automatic),3,51.54,1979.42,0.034331,1.77,Low,Standard Value,Standard Monitoring
+2751-TELCO,41,25-48m,Two year,DSL,Credit card (automatic),0,26.34,1039.96,0.033063,0.87,Low,Standard Value,Standard Monitoring
+1816-TELCO,72,49m+,Two year,DSL,Mailed check,1,62.86,4345.03,0.029876,1.88,Low,Standard Value,Standard Monitoring
+2703-TELCO,31,25-48m,One year,No,Credit card (automatic),0,22.39,696.68,0.029517,0.66,Low,Standard Value,Standard Monitoring
+2763-TELCO,62,49m+,One year,DSL,Mailed check,2,42.13,2583.56,0.028979,1.22,Low,Standard Value,Standard Monitoring
+2893-TELCO,70,49m+,Month-to-month,No,Mailed check,0,23.12,1583.77,0.026361,0.61,Low,Standard Value,Standard Monitoring
+1153-TELCO,41,25-48m,One year,No,Credit card (automatic),0,23.95,1020.97,0.025859,0.62,Low,Standard Value,Standard Monitoring
+2723-TELCO,55,49m+,Two year,DSL,Mailed check,2,61.42,3343.11,0.025303,1.55,Low,Standard Value,Standard Monitoring
+2275-TELCO,65,49m+,One year,DSL,Credit card (automatic),0,44.0,2912.45,0.024705,1.09,Low,Standard Value,Standard Monitoring
+2573-TELCO,54,49m+,Two year,DSL,Credit card (automatic),3,73.82,4086.13,0.024478,1.81,Low,High Value,Standard Monitoring
+2676-TELCO,63,49m+,Two year,DSL,Bank transfer (automatic),2,44.23,2881.36,0.023719,1.05,Low,Standard Value,Standard Monitoring
+2512-TELCO,40,25-48m,Two year,No,Bank transfer (automatic),0,23.77,932.48,0.023191,0.55,Low,Standard Value,Standard Monitoring
+1617-TELCO,51,49m+,One year,No,Bank transfer (automatic),0,18.35,956.47,0.022185,0.41,Low,Standard Value,Standard Monitoring
+1961-TELCO,71,49m+,Two year,DSL,Credit card (automatic),3,72.38,5076.53,0.021129,1.53,Low,High Value,Standard Monitoring
+2667-TELCO,50,49m+,Two year,DSL,Bank transfer (automatic),1,33.98,1752.06,0.021014,0.71,Low,Standard Value,Standard Monitoring
+1175-TELCO,60,49m+,One year,No,Electronic check,0,18.25,1071.19,0.020706,0.38,Low,Standard Value,Standard Monitoring
+1820-TELCO,55,49m+,Two year,DSL,Mailed check,1,40.4,2149.23,0.019444,0.79,Low,Standard Value,Standard Monitoring
+2922-TELCO,69,49m+,Two year,DSL,Bank transfer (automatic),1,55.55,3958.53,0.018961,1.05,Low,Standard Value,Standard Monitoring
+1859-TELCO,44,25-48m,Two year,No,Bank transfer (automatic),0,19.06,833.96,0.016906,0.32,Low,Standard Value,Standard Monitoring
+2854-TELCO,45,25-48m,Two year,No,Bank transfer (automatic),0,26.43,1217.94,0.014687,0.39,Low,Standard Value,Standard Monitoring
+1752-TELCO,54,49m+,Two year,No,Bank transfer (automatic),0,19.3,1056.86,0.014212,0.27,Low,Standard Value,Standard Monitoring
+1120-TELCO,58,49m+,One year,No,Bank transfer (automatic),0,21.72,1267.45,0.013445,0.29,Low,Standard Value,Standard Monitoring
+1490-TELCO,41,25-48m,Two year,No,Credit card (automatic),0,22.0,881.22,0.013137,0.29,Low,Standard Value,Standard Monitoring
+2881-TELCO,48,25-48m,Two year,No,Bank transfer (automatic),0,20.59,949.9,0.013123,0.27,Low,Standard Value,Standard Monitoring
+2875-TELCO,45,25-48m,Two year,No,Mailed check,0,18.25,822.21,0.011501,0.21,Low,Standard Value,Standard Monitoring
+2837-TELCO,58,49m+,One year,No,Credit card (automatic),0,27.13,1616.67,0.011334,0.31,Low,Standard Value,Standard Monitoring
+2276-TELCO,61,49m+,One year,No,Mailed check,0,31.56,1869.85,0.011244,0.35,Low,Standard Value,Standard Monitoring
+2508-TELCO,61,49m+,One year,No,Credit card (automatic),0,22.18,1301.01,0.011212,0.25,Low,Standard Value,Standard Monitoring
+2186-TELCO,72,49m+,One year,No,Bank transfer (automatic),0,24.63,1743.18,0.009653,0.24,Low,Standard Value,Standard Monitoring
+2742-TELCO,65,49m+,One year,No,Mailed check,0,18.57,1233.03,0.008608,0.16,Low,Standard Value,Standard Monitoring
+2265-TELCO,72,49m+,Two year,DSL,Credit card (automatic),3,47.79,3575.76,0.008546,0.41,Low,Standard Value,Standard Monitoring
+1345-TELCO,64,49m+,One year,No,Bank transfer (automatic),0,19.01,1220.64,0.008309,0.16,Low,Standard Value,Standard Monitoring
+2081-TELCO,67,49m+,Two year,No,Electronic check,0,22.62,1518.82,0.007487,0.17,Low,Standard Value,Standard Monitoring
+2832-TELCO,59,49m+,Two year,No,Bank transfer (automatic),0,20.59,1182.82,0.007045,0.15,Low,Standard Value,Standard Monitoring
+1409-TELCO,51,49m+,Two year,No,Credit card (automatic),0,22.06,1118.06,0.00683,0.15,Low,Standard Value,Standard Monitoring
+1927-TELCO,51,49m+,Two year,No,Mailed check,0,24.8,1304.47,0.006079,0.15,Low,Standard Value,Standard Monitoring
+2519-TELCO,65,49m+,One year,No,Credit card (automatic),0,24.45,1615.46,0.005976,0.15,Low,Standard Value,Standard Monitoring
+1864-TELCO,46,25-48m,Two year,No,Credit card (automatic),0,23.94,1089.48,0.005891,0.14,Low,Standard Value,Standard Monitoring
+2883-TELCO,67,49m+,Two year,No,Bank transfer (automatic),0,22.39,1503.71,0.005857,0.13,Low,Standard Value,Standard Monitoring
+2812-TELCO,54,49m+,Two year,No,Credit card (automatic),0,18.25,963.58,0.005544,0.1,Low,Standard Value,Standard Monitoring
+1911-TELCO,57,49m+,Two year,No,Mailed check,0,20.94,1176.22,0.005472,0.11,Low,Standard Value,Standard Monitoring
+1769-TELCO,55,49m+,Two year,No,Mailed check,0,18.25,1036.05,0.003857,0.07,Low,Standard Value,Standard Monitoring
+1783-TELCO,68,49m+,Two year,No,Credit card (automatic),0,18.25,1256.82,0.002969,0.05,Low,Standard Value,Standard Monitoring
+2522-TELCO,70,49m+,Two year,No,Credit card (automatic),0,18.25,1269.92,0.002064,0.04,Low,Standard Value,Standard Monitoring

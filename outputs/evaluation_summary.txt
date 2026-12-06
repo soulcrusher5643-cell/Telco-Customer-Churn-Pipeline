@@ -1,0 +1,39 @@
+TELCO CUSTOMER CHURN RETENTION & OFFER TARGETING - EVALUATION SUMMARY
+========================================================================
+Data Source           : Provided dataset (data\raw\WA_Fn-UseC_-Telco-Customer-Churn.csv)
+Train / Test Split    : 1600 train / 400 test (stratified, test_size=0.2)
+Selected Best Model   : LogisticRegression (criterion: test ROC-AUC)
+
+MODEL COMPARISON (HELD-OUT TEST SET)
+------------------------------------------------------------------------
+Model: LogisticRegression
+  ROC-AUC        : 0.8408
+  PR-AUC         : 0.5789
+  F1-Score       : 0.5534
+  Precision      : 0.4318
+  Recall         : 0.7703
+  Accuracy       : 0.7700
+  CV ROC-AUC     : 0.8513 +/- 0.0280
+  Confusion Mat  : TP=57, FP=75, FN=17, TN=251
+
+Model: HistGradientBoostingClassifier
+  ROC-AUC        : 0.8179
+  PR-AUC         : 0.4925
+  F1-Score       : 0.4065
+  Precision      : 0.5102
+  Recall         : 0.3378
+  Accuracy       : 0.8175
+  CV ROC-AUC     : 0.8117 +/- 0.0277
+  Confusion Mat  : TP=25, FP=24, FN=49, TN=302
+
+RETENTION TARGETING SUMMARY
+------------------------------------------------------------------------
+Evaluated Customers        : 400
+Total Monthly Rev at Risk  : $10,780.95
+Annualized Rev at Risk     : $129,371.40
+
+Counts & Revenue at Risk by Retention Action:
+  - Priority Account Outreach + Custom Retention Offer: 87 customers | avg prob=80.6% | monthly rev at risk=$6,270.00
+  - Targeted Retention Discount / Plan Check: 31 customers | avg prob=71.4% | monthly rev at risk=$1,200.53
+  - Proactive Engagement / Auto-Pay & Bundle Nudge: 39 customers | avg prob=45.4% | monthly rev at risk=$1,289.88
+  - Standard Monitoring: 243 customers | avg prob=12.8% | monthly rev at risk=$2,020.54
