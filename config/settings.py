@@ -47,7 +47,6 @@ class PipelineConfig:
     processed_data_path: Path = Path("data/processed/cleaned_churn_data.csv")
     retention_targets_path: Path = Path("outputs/retention_targets.csv")
     evaluation_summary_path: Path = Path("outputs/evaluation_summary.txt")
-    html_report_path: Path = Path("outputs/business_report.html")
     model_artifact_path: Path = Path("outputs/champion_model.joblib")
     metrics_artifact_path: Path = Path("outputs/model_metrics.json")
     log_file_path: Path = Path("logs/pipeline.log")
@@ -60,4 +59,3 @@ class PipelineConfig:
     high_risk_threshold: float = 0.60
     medium_risk_threshold: float = 0.35
     high_value_monthly_charge: float = 70.0
-    report_top_n_customers: int = 150

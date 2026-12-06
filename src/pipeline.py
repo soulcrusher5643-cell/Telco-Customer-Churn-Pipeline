@@ -16,7 +16,6 @@ from src.modeling import (
     train_and_compare_models,
 )
 from src.preprocessing import clean_churn_data
-from src.report_html import generate_business_report
 from src.sample_data import generate_synthetic_telco_data
 
 
@@ -160,15 +159,6 @@ def run_pipeline(
     )
     logger.info("Saved evaluation summary to %s", summary_path)
 
-    report_path = generate_business_report(
-        retention_targets=retention_targets_df,
-        model_metrics=model_result.metrics,
-        best_model_name=model_result.best_model_name,
-        output_path=config.html_report_path,
-        config=config,
-        dataset_source_note=dataset_source_note,
-    )
-
     model_path, metrics_path = save_model_artifacts(
         result=model_result,
         model_path=config.model_artifact_path,
@@ -181,7 +171,6 @@ def run_pipeline(
         "metrics": model_result.metrics,
         "retention_targets_path": targets_path,
         "evaluation_summary_path": summary_path,
-        "html_report_path": report_path,
         "processed_data_path": processed_path,
         "model_artifact_path": model_path,
         "metrics_artifact_path": metrics_path,

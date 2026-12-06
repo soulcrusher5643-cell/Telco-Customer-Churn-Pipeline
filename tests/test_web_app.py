@@ -55,7 +55,6 @@ def test_web_app_single_and_batch_prediction(tmp_path: Path) -> None:
         processed_data_path=tmp_path / "processed.csv",
         retention_targets_path=tmp_path / "targets.csv",
         evaluation_summary_path=tmp_path / "summary.txt",
-        html_report_path=tmp_path / "report.html",
         model_artifact_path=tmp_path / "champion_model.joblib",
         metrics_artifact_path=tmp_path / "model_metrics.json",
         log_file_path=tmp_path / "pipeline.log",

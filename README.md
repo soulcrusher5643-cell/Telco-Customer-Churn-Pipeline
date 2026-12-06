@@ -15,11 +15,11 @@ Build an end-to-end, leakage-free machine learning and business decision pipelin
 2. Engineers interpretable domain features representing tenure cohorts, realized monthly spend, and service stickiness.
 3. Benchmarks linear and gradient-boosted classifiers on a stratified split and selects the champion model by held-out ROC-AUC.
 4. Translates predicted churn probabilities and `MonthlyCharges` into tiered retention actions and `monthly_revenue_at_risk`.
-5. Produces auditable CSV/text deliverables and a self-contained executive HTML dashboard (`outputs/business_report.html`).
+5. Produces auditable CSV/text deliverables, persisted model artifacts, and an interactive FastAPI web dashboard (`src/web_app.py`).
 
 ## Proposed Solution
 
-The solution separates **data ingestion**, **preprocessing**, **domain feature engineering**, **leakage-safe modeling**, **commercial retention decisioning**, and **executive HTML reporting** into typed, logged Python modules configured via an immutable dataclass ([`PipelineConfig`](file:///C:/Users/Trimil%20Triliver%20John/Downloads/SEP/Mentoring%20Project/config/settings.py)).
+The solution separates **data ingestion**, **preprocessing**, **domain feature engineering**, **leakage-safe modeling**, **commercial retention decisioning**, and **interactive web serving** into typed, logged Python modules configured via an immutable dataclass ([`PipelineConfig`](file:///C:/Users/Trimil%20Triliver%20John/Downloads/SEP/Mentoring%20Project/config/settings.py)).
 
 Customers are segmented into four actionable retention tiers using configurable probability thresholds (`high_risk_threshold = 0.60`, `medium_risk_threshold = 0.35`) and revenue thresholds (`high_value_monthly_charge = 70.0`):
 
@@ -44,7 +44,8 @@ Mentoring Project/
 ├── outputs/
 │   ├── retention_targets.csv  # Prioritized customer list sorted by churn_probability
 │   ├── evaluation_summary.txt # Model comparison & retention tier summary
-│   └── business_report.html   # Self-contained dark slate/blue HTML dashboard
+│   ├── champion_model.joblib  # Serialized champion pipeline
+│   └── model_metrics.json     # Benchmark evaluation metrics
 ├── src/
 │   ├── __init__.py
 │   ├── logging_utils.py       # Console + file logger configuration
@@ -54,7 +55,6 @@ Mentoring Project/
 │   ├── features.py            # tenure_bucket, avg_billed_monthly, addon_count
 │   ├── modeling.py            # ColumnTransformer + LogisticRegression vs HistGradientBoostingClassifier
 │   ├── decision.py            # Retention offer tiering & monthly_revenue_at_risk
-│   ├── report_html.py         # Searchable/filterable HTML executive dashboard
 │   ├── inference.py           # Single-record & CSV batch scoring helpers
 │   ├── web_app.py             # Interactive FastAPI web app for live user input
 │   └── pipeline.py            # End-to-end orchestration CLI
@@ -82,7 +82,7 @@ This project targets the **IBM / Kaggle Telco Customer Churn** dataset (`WA_Fn-U
 - **pandas** (`3.0.5`) & **numpy** (`2.5.1`) for tabular data processing
 - **scikit-learn** (`1.9.0`) for `ColumnTransformer`, `Pipeline`, `StratifiedKFold`, `LogisticRegression`, `HistGradientBoostingClassifier`, and evaluation metrics
 - **pytest** (`9.2.0`) for automated unit testing
-- **HTML5 / CSS3 / Vanilla JS** for the self-contained executive dashboard (`outputs/business_report.html`)
+- **FastAPI & Uvicorn** (`0.141.1` / `0.52.1`) for the interactive web dashboard (`src/web_app.py`)
 
 ## Setup Instructions
 
@@ -118,7 +118,7 @@ Generated outputs:
 - `data/processed/cleaned_churn_data.csv`
 - `outputs/retention_targets.csv`
 - `outputs/evaluation_summary.txt`
-- `outputs/business_report.html` (open directly in any browser)
+- `outputs/champion_model.joblib` & `outputs/model_metrics.json`
 - `logs/pipeline.log`
 
 ## How to Run Tests
@@ -155,6 +155,6 @@ Out-of-sample retention targeting summary (`400` evaluated customers):
 ## Future Improvements
 
 1. Apply **probability calibration** (`CalibratedClassifierCV` with isotonic or sigmoid scaling) when using `class_weight="balanced"` so `churn_probability * MonthlyCharges` is unbiased in expected dollar terms.
-2. Add **hyperparameter tuning** (`RandomizedSearchCV` / `GridSearchCV`) and SHAP feature explanations per high-risk customer in `business_report.html`.
+2. Add **hyperparameter tuning** (`RandomizedSearchCV` / `GridSearchCV`) and SHAP feature explanations per high-risk customer in the web dashboard.
 3. Incorporate **uplift / causal retention modeling** to distinguish persuadable customers from lost causes or sure things.
 4. Persist trained model artifacts (`joblib`) with versioned schema checks for batch/API scoring.
